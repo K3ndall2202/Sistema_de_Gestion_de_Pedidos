@@ -2,7 +2,7 @@
 # Sistema de Gestión de Pedidos
 
 ## Integrante
-Nombre completo del estudiante
+Kendall Campos Obregón
 
 ## Descripción
 Este proyecto consiste en un sistema de gestión de pedidos para una cafetería. Permite registrar productos, realizar pedidos, consultar pedidos pendientes y procesados, buscar información y llevar un historial de las operaciones realizadas.
