@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Archivos de origen">
+      <UniqueIdentifier>{9CCF8E07-527D-4F1A-8B0E-1537884D50BE}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx</Extensions>
+    </Filter>
+    <Filter Include="Archivos de encabezado">
+      <UniqueIdentifier>{B61282D3-9A65-465E-A594-C6F645A60671}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp"><Filter>Archivos de origen</Filter></ClCompile>
+    <ClCompile Include="Productos.cpp"><Filter>Archivos de origen</Filter></ClCompile>
+    <ClCompile Include="Pedidos.cpp"><Filter>Archivos de origen</Filter></ClCompile>
+    <ClCompile Include="ColaPedidos.cpp"><Filter>Archivos de origen</Filter></ClCompile>
+    <ClCompile Include="ListaProcesados.cpp"><Filter>Archivos de origen</Filter></ClCompile>
+    <ClCompile Include="Historial.cpp"><Filter>Archivos de origen</Filter></ClCompile>
+    <ClCompile Include="ArbolProductos.cpp"><Filter>Archivos de origen</Filter></ClCompile>
+    <ClCompile Include="Menus.cpp"><Filter>Archivos de origen</Filter></ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Modelos.h"><Filter>Archivos de encabezado</Filter></ClInclude>
+    <ClInclude Include="Productos.h"><Filter>Archivos de encabezado</Filter></ClInclude>
+    <ClInclude Include="Pedidos.h"><Filter>Archivos de encabezado</Filter></ClInclude>
+    <ClInclude Include="ColaPedidos.h"><Filter>Archivos de encabezado</Filter></ClInclude>
+    <ClInclude Include="ListaProcesados.h"><Filter>Archivos de encabezado</Filter></ClInclude>
+    <ClInclude Include="Historial.h"><Filter>Archivos de encabezado</Filter></ClInclude>
+    <ClInclude Include="ArbolProductos.h"><Filter>Archivos de encabezado</Filter></ClInclude>
+    <ClInclude Include="Menus.h"><Filter>Archivos de encabezado</Filter></ClInclude>
+  </ItemGroup>
+</Project>
